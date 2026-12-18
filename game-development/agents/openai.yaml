@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏开发 · Unity / Unreal Engine"
+  short_description: "Unity / UE 游戏开发：玩法、资产动画、构建与实机验收"
+  default_prompt: "使用 $game-development，结合当前项目推进 Unity 或 Unreal Engine 游戏开发，并验证实际运行结果。"
