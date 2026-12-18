@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D 游戏开发"
+  short_description: "制作可玩 3D 场景、角色交互与实景重建，优化写实材质、自然植被、雨天积水和电影级镜头"
+  default_prompt: "使用 $develop-3d-game 帮我把这个故事片段做成一个能试玩的 3D 场景。"
